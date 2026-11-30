@@ -3,8 +3,10 @@
   "version": "0.1.0",
   "description": "Witchery: Resurrected aims to recreate and improve the popular Witchery Minecraft mod in modern versions; with a focus on customizability.",
   "scripts": {
-    "dev": "react-scripts start",
-    "build": "react-scripts build"
+    "dev": "vite",
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
   },
   "repository": {
     "type": "git",
@@ -31,12 +33,15 @@
   "dependencies": {
     "@material-ui/core": "^4.12.4",
     "@material-ui/icons": "^4.11.3",
-    "eslint": "^8.14.0",
-    "eslint-config-react-app": "^7.0.1",
-    "eslint-config-standard": "^17.0.0",
+    "@vitejs/plugin-react": "^6.3.0",
     "react": "^18.0.0",
     "react-dom": "^18.0.0",
     "react-router-dom": "^6.3.0",
-    "react-scripts": "^5.0.1"
+    "vite": "^8.4.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.14.0",
+    "eslint-config-react-app": "^7.0.1",
+    "eslint-config-standard": "^17.0.0"
   }
 }
